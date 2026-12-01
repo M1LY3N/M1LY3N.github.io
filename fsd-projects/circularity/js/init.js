@@ -20,17 +20,25 @@ var init = function (window) {
         ///////////////////
         
         // TODO 1 : Declare and initialize our variables
-
+        var circle;
+        var circle = []
 
 
         // TODO 2 : Create a function that draws a circle 
+        var drawCircle = function() {
+            circle = draw.randomCircleInArea(canvas,true,true,'#999',2);
+            physikz.addRandomVelocity(circle, canvas);
+            circles.push(circle);
+            view.addChild(circle);
         
 
-
+        }
         // TODO 3 : Call the drawCircle() function
-
-
-
+        drawCircle();
+        drawCircle();
+        drawCircle();
+        drawCircle();
+        drawCircle();
         // TODO 7 : Use a loop to create multiple circles
 
 
