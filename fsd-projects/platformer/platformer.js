@@ -20,7 +20,7 @@ $(function () {
     createPlatform(-50, -50, canvas.width + 100, 50); // top wall
     createPlatform(-50, canvas.height - 10, canvas.width + 100, 200, "rgb(118, 0, 233)"); // bottom wall
     createPlatform(-50, -50, 50, canvas.height + 500); // left wall
-    createPlatform(canvas.width, -50, 50, canvas.height + 100); // right wall
+    createPlatform(canvas.width, -50, 50, canvas.height + 100); // rightwall
 
     //////////////////////////////////
     // ONLY CHANGE BELOW THIS POINT //
