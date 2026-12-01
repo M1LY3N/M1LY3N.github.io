@@ -42,14 +42,14 @@ $(function () {
 
 
     // TODO 3 - Create Collectables
-  createCollectable("max", 1320,500);
-
-
+   createCollectable("max", 1320,500);
+   createCollectable("max", 1100,650);
+   createCollectable("max", 900,550); 
     
     // TODO 4 - Create Cannons
    createCannon("bottom", 300, 500);
-
-    
+   createCannon("bottom", 450, 500);   
+   createCannon("bottom", 550, 500);  
     
     //////////////////////////////////
     // ONLY CHANGE ABOVE THIS POINT //
