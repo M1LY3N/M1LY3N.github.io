@@ -27,7 +27,7 @@ var init = function (window) {
         // TODO 2 : Create a function that draws a circle 
         var drawCircle = function() {
             circle = draw.randomCircleInArea(canvas,true,true,'#999',2);
-            physikz.addRandomVelocity(circle, canvas);
+            physikz.addRandomVelocity(circle, canvas, 5, 10);
             circles.push(circle);
             view.addChild(circle);
         
