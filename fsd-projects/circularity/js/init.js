@@ -25,16 +25,16 @@ var init = function (window) {
 
         // TODO 2 : Create a function that draws a circle 
          function drawCircle() {
-            draw.randomCircleInArea(physikz.addRandomVelocity);
-           var circle = draw.randomCircleInArea(canvas,true ,true, "#999" , 2);
-            physikz.addRandomVelocity(circle, canvas, 5, 5);
-            circles.push(circle);
-            view.addChild(circle);
-        
+          var circle = draw.randomCircleInArea(canvas, true, true, "#999", 2);
+           physikz.addRandomVelocity(circle, canvas, 5, 5);
+           view.addChild(circle);
+           circles.push(circle);
+
+
 
         }
         // TODO 3 : Call the drawCircle() function
-        drawCircle();
+        // drawCircle();
 
         // TODO 7 : Use a loop to create multiple circles
         // for (var i =0; i <=4; i++){
@@ -56,17 +56,18 @@ var init = function (window) {
         */
         function update() {
             // TODO 4 : Update the position of each circle using physikz.updatePosition()
-            for (var i = 0; i < circles.length; i++) {
-             // Code to update each circle
-             physikz.updatePosition(circle[i]);
-             game.checkCirclePosition(circles[i]);
+           
            }
 
             // TODO 5 : Call game.checkCirclePosition() on your circles
             
 
             // TODO 8 / TODO 9 : Iterate over the array
-           
+                  for (var i = 0; i < circles.length; i++) {
+             // Code to update each circle
+             physikz.updatePosition(circles[i]); //circle?
+             game.checkCirclePosition(circles[i]);
+           }
             
         }
     
