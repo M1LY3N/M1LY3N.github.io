@@ -81,6 +81,7 @@ var init = function (window) {
         //      game.checkCirclePosition(circles[i]);
         //    }
             
+        for (var i = 0)
         }
     
         /* 
@@ -96,11 +97,11 @@ var init = function (window) {
             }
             
             // TODO 6 : YOUR CODE STARTS HERE //////////////////////
-            if (circle.x > 0){
-            circle = canvas.width
+            if (circle.x < 0){
+            circle.x = canvas.width
             }
 
-            if (circle.y = 0){
+            if (circle.y < 0){
                 circle.y = canvas.height
 
 
