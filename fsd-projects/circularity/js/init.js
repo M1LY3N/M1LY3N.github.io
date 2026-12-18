@@ -25,8 +25,9 @@ var init = function (window) {
 
         // TODO 2 : Create a function that draws a circle 
          function drawCircle() {
-          var circle = draw.randomCircleInArea(canvas, true, true, "#999", 2);
-           physikz.addRandomVelocity(circle, canvas, 5, 5);
+           draw.randomCircleInArea(physikz.addRandomVelocity);
+           var circle = draw.randomCircleInArea(canvas, true, true, "#999", 2);
+           physikz.addRandomVelocity(circle, canvas, 5,5);
            view.addChild(circle);
            circles.push(circle);
 
@@ -34,18 +35,18 @@ var init = function (window) {
 
         }
         // TODO 3 : Call the drawCircle() function
-        // drawCircle();
-
+        drawCircle();
+        drawCircle();
+        drawCircle();
+        drawCircle();
+        drawCircle();
+        drawCircle();
+        
         // TODO 7 : Use a loop to create multiple circles
         // for (var i =0; i <=4; i++){
-        // drawCircle();
-        // drawCircle();
-        // drawCircle();
-        // drawCircle();
-        // drawCircle();
         // }
         for (var i = 0; i <= 50; i++) {
-        drawCircle()  
+        drawCircle();
         }
 
 
@@ -75,14 +76,15 @@ var init = function (window) {
  
 
             // TODO 8 / TODO 9 : Iterate over the array
-        //           for (var i = 0; i < circles.length; i++) {
-        //      // Code to update each circle
-        //      physikz.updatePosition(circles[i]); //circle?
-        //      game.checkCirclePosition(circles[i]);
-        //    }
+             for (var i = 0; i < 50; i++) {
+             // Code to update each circle
+             game.checkCirclePosition(circles[i]);
+             physikz.updatePosition(circles[i]); //circle?
             
-        for (var i = 0)
-        }
+           }
+        
+        // for (var i = 0; ;){
+        // }
     
         /* 
         This Function should check the position of a circle that is passed to the 
@@ -107,7 +109,7 @@ var init = function (window) {
 
             }
             if (circle.y > canvas.height){
-                circle.y = 0
+                circle.y = 26
 
             }
 
@@ -134,4 +136,4 @@ if((typeof process !== 'undefined') &&
     (typeof process.versions.node !== 'undefined')) {
     // here, export any references you need for tests //
     module.exports = init;
-}
+}}
